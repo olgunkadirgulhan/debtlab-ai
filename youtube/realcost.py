@@ -33,6 +33,20 @@ OUT = HERE / 'out' / 'realcost'
 W, H, FPS = 1080, 1920, 30
 BG, BG2 = (20, 20, 22), (32, 30, 30)
 WHITE, GREY, DIM, ORANGE, TAG = (245, 245, 240), (120, 120, 125), (170, 168, 165), (255, 106, 32), (250, 248, 240)
+THEME = 'dark'   # 2026-11-29 style test: 'paper' = cut-paper look (realcost_paper.py); log youtube/realcost_theme.csv
+
+
+def set_theme(t):
+    global THEME, BG, BG2, WHITE, GREY, DIM, ORANGE, TAG
+    THEME = t
+    if t == 'paper':
+        import realcost_paper as RP
+        P = RP.PALETTE; BG, BG2, WHITE, GREY, DIM, ORANGE, TAG = (P[k] for k in ('BG', 'BG2', 'WHITE', 'GREY', 'DIM', 'ORANGE', 'TAG'))
+
+
+def finish(img):
+    if THEME != 'paper': return img
+    import realcost_paper as RP; return RP.finish(img)
 ANTON = str(HERE / 'assets' / 'fonts' / 'Anton-Regular.ttf')
 MONT = str(HERE / 'assets' / 'fonts' / 'Montserrat.ttf')
 DRY = '--dry-run' in sys.argv
@@ -430,7 +444,7 @@ def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
 
 def background():
     img = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(img)
-    for y in range(0, H, 4):
+    for y in (range(0, H, 4) if THEME != 'paper' else ()):
         d.line([(0, y), (W, y)], fill=tuple(int(a + (b - a) * y / H) for a, b in zip(BG, BG2)))
     d.text((W // 2, 150), 'T R U E   C O S T   M A T H', font=font(MONT, 40), fill=ORANGE, anchor='mm')   # 2026-11-07 marka
     return img
@@ -517,7 +531,7 @@ def render(v, mp4):
                          stdin=subprocess.PIPE)
     for i, dd in enumerate(durs):
         for k in range(int(dd * FPS)):
-            p.stdin.write(frame(base, v, i, k / FPS, v['beats'][i]).tobytes())
+            p.stdin.write(finish(frame(base, v, i, k / FPS, v['beats'][i])).tobytes())
     p.stdin.close(); p.wait()
     if p.returncode: raise RuntimeError('ffmpeg hata')
     return mp4
@@ -545,6 +559,8 @@ def main():
             log(f'günlük sınır dolu ({cnt})'); return
         log(f'kanal: {upload.check_channel()}')
     D = load_data(); rnd = random.Random()
+    set_theme(os.environ.get('RC_THEME') or rnd.choice(['dark', 'paper']))   # A/B: half the Shorts in the paper look
+    log(f'theme: {THEME}')
     OUT.mkdir(parents=True, exist_ok=True)
     for i in range(n):
         # 2026-10-25: aynı başlık iki kez yüklenmez (tekrar eden başlıkları YouTube dağıtmıyor)
@@ -561,6 +577,8 @@ def main():
             log(f'  [dry-run] {mp4}\n{v["desc"]}'); continue
         vid = upload.upload(mp4, v['title'] + ' #Shorts', v['desc'], v['tags'], privacy)
         record(tid, vid, privacy, v['title'], v['fmt'])
+        TL = HERE / 'realcost_theme.csv'; newt = not TL.exists()
+        with TL.open('a', encoding='utf-8') as f: f.write(('video_id,theme,fmt,date_utc\n' if newt else '') + f"{vid},{THEME},{v['fmt']},{datetime.now(timezone.utc):%Y-%m-%d %H:%M}\n")
         log(f'  ✓ https://youtu.be/{vid}')
 
 

@@ -438,7 +438,7 @@ def render(v, mp4):
                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', str(mp4)], stdin=subprocess.PIPE)
     for i, dd in enumerate(durs):
         for k in range(int(dd * R.FPS)):
-            p.stdin.write(frame(base, v, i, k / R.FPS, dd).tobytes())
+            p.stdin.write(R.finish(frame(base, v, i, k / R.FPS, dd)).tobytes())
     p.stdin.close(); p.wait()
     if p.returncode: raise RuntimeError('ffmpeg hata')
     return mp4
