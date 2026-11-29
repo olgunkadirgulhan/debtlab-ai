@@ -3,7 +3,7 @@ import { PageIntro } from "@/components/Blocks";
 import { SITE_URL } from "@/lib/site";
 
 const HREF = "/embed/";
-const SNIPPET = `<iframe src="${SITE_URL}/widget/credit-card-payoff.html" title="Credit card payoff calculator" width="100%" height="360" style="border:0;max-width:540px" loading="lazy"></iframe>
+const SNIPPET = `<iframe src="${SITE_URL}/widget/credit-card-payoff" title="Credit card payoff calculator" width="100%" height="360" style="border:0;max-width:540px" loading="lazy"></iframe>
 <p style="font-size:12px">Calculator by <a href="${SITE_URL}/calculators/credit-card-payoff/">DebtLab credit card payoff calculator</a></p>`;
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export default function Page() {
         Paste the code below into any page. Free, no signup, no ads inside the widget, no cookies.
       </PageIntro>
       <h2 className="mb-3 text-xl font-bold">Preview</h2>
-      <iframe src="/widget/credit-card-payoff.html" title="Credit card payoff calculator preview" width="100%" height="360" style={{ border: 0, maxWidth: 540 }} loading="lazy" />
+      <iframe src="/widget/credit-card-payoff" title="Credit card payoff calculator preview" width="100%" height="360" style={{ border: 0, maxWidth: 540 }} loading="lazy" />
       <h2 className="mb-3 mt-10 text-xl font-bold">Embed code</h2>
       <p className="mb-3 text-muted">Copy and paste this HTML where you want the calculator to appear (WordPress: use a Custom HTML block).</p>
       <pre className="overflow-x-auto rounded-xl border border-line bg-brand-soft p-4 text-xs"><code>{SNIPPET}</code></pre>
