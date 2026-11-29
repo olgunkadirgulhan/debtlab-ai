@@ -21,6 +21,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `Pay Off ${money(p.balance)} Credit Card Debt at ${p.apr}% APR`,
     description: `${money(p.balance)} at ${p.apr}% APR costs about ${money(s.monthlyInterest)} a month in interest. See the payment for 1-5 years, the minimum-payment trap, and balance transfer vs loan math.`,
     alternates: { canonical: href },
+    // 11-29: 73 near-identical pages got 1 GSC impression in 60 days; blog posts cover the same
+    // amounts and rank. Keep pages for users/links, drop from the index (thin/scaled-content risk).
+    robots: { index: false, follow: true },
   };
 }
 

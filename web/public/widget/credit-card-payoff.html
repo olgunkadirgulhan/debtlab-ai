@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Credit Card Payoff Calculator – DebtLab</title><meta name="robots" content="noindex">
+<link rel="canonical" href="https://debtlabai.com/calculators/credit-card-payoff/">
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#0f172a;background:#fff}
+.w{border:1px solid #e2e8f0;border-radius:14px;padding:16px;max-width:520px}
+h2{margin:0 0 12px;font-size:18px}label{display:block;font-size:13px;color:#475569;margin:8px 0 3px}
+input{width:100%;padding:9px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px}
+.g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}@media(max-width:420px){.g{grid-template-columns:1fr}}
+.r{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.s{background:#eaf1fc;border-radius:10px;padding:10px}
+.s b{display:block;font-size:20px;color:#0f52ba}.s span{font-size:12px;color:#475569}
+.x{margin-top:10px;font-size:13px;color:#15803d}.e{color:#b91c1c}
+.f{margin-top:12px;font-size:12px;color:#64748b}.f a{color:#0f52ba;font-weight:600}
+</style></head><body><div class="w">
+<h2>Credit Card Payoff Calculator</h2>
+<div class="g"><div><label for="b">Balance ($)</label><input id="b" type="number" min="0" value="5000"></div>
+<div><label for="a">APR (%)</label><input id="a" type="number" min="0" step="0.1" value="24"></div>
+<div><label for="p">Monthly payment ($)</label><input id="p" type="number" min="0" value="200"></div></div>
+<div class="r"><div class="s"><b id="m">–</b><span>to pay off</span></div><div class="s"><b id="i">–</b><span>total interest</span></div></div>
+<div class="x" id="x"></div>
+<div class="f">Estimate only, not financial advice. Free calculator by <a id="lnk" href="https://debtlabai.com/calculators/credit-card-payoff/?utm_source=widget" target="_blank" rel="noopener">DebtLab</a></div>
+</div><script>
+var $=function(i){return document.getElementById(i)};
+function run(B,A,P){var r=A/1200,n=0,t=0;if(B<=0)return{n:0,t:0};if(P<=B*r)return null;
+while(B>0.005&&n<1200){var it=B*r;t+=it;B=B+it-P;n++}return{n:n,t:t}}
+function dur(n){var y=Math.floor(n/12),m=n%12;return(y?y+" yr ":"")+(m||!y?m+" mo":"")}
+function usd(v){return"$"+Math.round(v).toLocaleString("en-US")}
+function go(){var B=+$("b").value||0,A=+$("a").value||0,P=+$("p").value||0,R=run(B,A,P);
+if(!R){$("m").textContent="Never";$("i").textContent="–";$("x").className="x e";
+$("x").textContent="Payment is below the monthly interest ("+usd(B*A/1200)+"). Pay more to shrink the balance.";return}
+$("m").textContent=dur(R.n);$("i").textContent=usd(R.t);var E=run(B,A,P+50);
+$("x").className="x";$("x").textContent=E&&R.n>1?"Paying $50 more a month saves "+usd(R.t-E.t)+" and "+dur(R.n-E.n)+".":""}
+["b","a","p"].forEach(function(i){$(i).addEventListener("input",go)});go();
+</script></body></html>

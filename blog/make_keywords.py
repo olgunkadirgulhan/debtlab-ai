@@ -53,7 +53,10 @@ EVERGREEN = [
 
 def longtail(rng):
     rows = []
-    for b in [1000, 2000, 3000, 4000, 5000, 7500, 10000, 12000, 15000, 20000, 25000, 30000]:
+    # 11-29: GSC shows exact-amount long-tail ranks 1-10; big balances (45k/80k) get queries too.
+    for b in [1000, 2000, 3000, 4000, 5000, 7500, 10000, 12000, 15000, 20000, 25000, 30000,
+              500, 1500, 2500, 3500, 6000, 7000, 8000, 9000, 11000, 13000, 14000, 16000, 18000,
+              35000, 40000, 45000, 50000, 60000, 70000, 80000, 100000]:
         apr = rng.choice([19, 21, 22, 24, 26, 28])
         rows.append((f"how long to pay off {m(b)} in credit card debt with minimum payments", "min_trap",
                      p(balance=b, apr=apr, min_pct=1, min_floor=25)))
@@ -63,11 +66,15 @@ def longtail(rng):
             rows.append((f"how to pay off {m(b)} credit card debt", "extra_payment", p(balance=b, apr=apr, payment=pay, extra=extra)))
             rows.append((f"paying {m(pay + extra)} a month on {m(b)} credit card", "extra_payment",
                          p(balance=b, apr=apr, payment=pay, extra=extra)))
-    for lim in [1000, 1500, 2000, 3000, 5000, 7500, 10000, 15000]:
+    for lim in [1000, 1500, 2000, 3000, 5000, 7500, 10000, 15000,
+                300, 500, 750, 1200, 2500, 4000, 6000, 8000, 12000, 20000, 25000, 30000]:
         u = rng.choice([45, 50, 60, 70, 80, 90])
         bal = int(lim * u / 100)
         rows.append((f"credit utilization on a {m(lim)} credit limit", "utilization", p(balance=bal, limit=lim)))
         rows.append((f"is {u} percent credit utilization bad", "utilization", p(balance=bal, limit=lim)))
+    for u in [10, 20, 25, 30, 35, 40, 55, 65, 75, 85, 95, 100]:
+        lim = rng.choice([2000, 3000, 5000, 8000, 10000])
+        rows.append((f"is {u} percent credit utilization bad", "utilization", p(balance=int(lim * u / 100), limit=lim)))
     for n, debts, budget in [(3, SNOW_A, 890), (4, SNOW_B, 840)]:
         rows.append((f"debt snowball example with {n} debts", "snowball_vs_avalanche", p(debts=debts, budget=budget)))
         rows.append((f"debt avalanche example with {n} debts", "snowball_vs_avalanche", p(debts=debts, budget=budget - 150)))
