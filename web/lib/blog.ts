@@ -11,6 +11,7 @@ export type Post = {
   title: string;
   description: string;
   date: string;
+  updated?: string;
   calculator?: string;
   video?: string;
   faq?: { q: string; a: string }[];
@@ -29,6 +30,7 @@ function read(file: string): Post {
     description: data.description,
     // gray-matter turns an unquoted YAML date into a Date object
     date: (data.date instanceof Date ? data.date.toISOString() : String(data.date)).slice(0, 10),
+    updated: data.updated ? (data.updated instanceof Date ? data.updated.toISOString() : String(data.updated)).slice(0, 10) : undefined,
     calculator: data.calculator,
     video: data.video,
     faq: data.faq,

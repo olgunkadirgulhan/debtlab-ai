@@ -66,6 +66,11 @@ Requirements:
 - Do not claim to be a financial advisor. Do not name specific banks or products.
 - Use GENERAL facts only where they genuinely help answer the query. Never pad with loosely related sections.
 - Never write the fact labels as code-style words (no underscores); weave the numbers into normal sentences.
+- The fact labels are only descriptions for you. NEVER copy a label as a phrase. Bad: "an extra per month of $200",
+  "interest with payment only reaches $6,493", "amounts owed 30%". Good: "an extra $200 a month",
+  "paying only $450 a month costs $6,493 in interest", "amounts owed make up about 30% of a FICO score".
+- Write like a friendly human expert talking to one reader: short sentences, plain words, no filler like
+  "regain control of your personal finances" or "debt payoff journey". Every paragraph should teach something concrete.
 - "faq": exactly 4 questions a reader might ask, each answer 2-3 sentences, following the same number rules.
 
 Return JSON: {{"title": "...", "description": "140-160 character meta description", "body": "...", "faq": [{{"q": "...", "a": "..."}}]}}
@@ -96,6 +101,26 @@ def next_keyword():
             if slugify(row["keyword"]) not in done:
                 return row
     return None
+
+
+REV = 2  # bump when the prompt changes enough that old posts should be regenerated
+
+
+def next_rewrite():
+    """Oldest post below REV whose keyword is still in keywords.csv -> (row, original date)."""
+    with KEYWORDS.open(newline="", encoding="utf-8") as f:
+        rows = {slugify(r["keyword"]): r for r in csv.DictReader(f)}
+    todo = []
+    for p in existing_posts():
+        head = p.read_text(encoding="utf-8").split("\n---", 1)[0]
+        m_rev = re.search(r"^rev: (\d+)", head, re.M)
+        m_date = re.search(r"^date: (\S+)", head, re.M)
+        if (int(m_rev.group(1)) if m_rev else 1) < REV and p.stem in rows and m_date:
+            todo.append((m_date.group(1), p.stem))
+    if not todo:
+        return None, None
+    date, stem = min(todo)
+    return rows[stem], date
 
 
 def facts_table(f):
@@ -139,6 +164,12 @@ def check(article, allowed_facts):
         problems.append("faq must have exactly 4 items")
     if re.search(r"\byou will\b|\bguarantee", text, re.I):
         problems.append("contains 'you will' or a guarantee")
+    low = text.lower()
+    labels = {k.replace("_", " ") for d in allowed_facts.values() for k in d} - {"months per year"}
+    echoed = sorted(l for l in labels if len(l.split()) >= 3 and l in low)
+    echoed += [p for p in ("extra per month of", "with payment only", "saved of $", "debt payoff journey") if p in low]
+    if echoed:
+        problems.append(f"copied fact labels as phrases (rewrite naturally): {', '.join(echoed[:6])}")
     leaked = sorted(set(re.findall(r"\b[a-z]+_[a-z_]+\b", text)))
     if leaked:
         problems.append(f"raw field names in the text: {', '.join(leaked[:6])}")
@@ -157,9 +188,17 @@ def yaml_str(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--rewrite", action="store_true", help="regenerate the oldest post not yet at REV (same slug/date)")
     args = ap.parse_args()
 
-    kw = next_keyword()
+    old_date = None
+    if args.rewrite:
+        kw, old_date = next_rewrite()
+        if not kw:
+            print("[blog] nothing left to rewrite")
+            return
+    else:
+        kw = next_keyword()
     if not kw:
         print("::warning::blog/keywords.csv is used up")
         return
@@ -171,7 +210,7 @@ def main():
 
     prompt = PROMPT.format(
         keyword=kw["keyword"],
-        facts=json.dumps(readable(f), indent=2),
+        facts=json.dumps(readable({k: v for k, v in f.items() if k != "months_per_year"}), indent=2),
         general=json.dumps(readable(GENERAL), indent=2),
         calc_url=calc,
         calc_name=CALC_NAMES[calc],
@@ -200,13 +239,16 @@ def main():
         "---",
         f"title: {yaml_str(article['title'])}",
         f"description: {yaml_str(article['description'])}",
-        f"date: {datetime.now(timezone.utc).strftime('%Y-%m-%d')}",
+        f"date: {old_date or datetime.now(timezone.utc).strftime('%Y-%m-%d')}",
+        f"rev: {REV}",
         f"keyword: {yaml_str(kw['keyword'])}",
         f"calculator: {calc}",
     ]
     if video:
         fm.append(f"video: {video}")
-    if draft:
+    if old_date:
+        fm.append(f"updated: {datetime.now(timezone.utc).strftime('%Y-%m-%d')}")
+    elif draft:
         fm.append("draft: true")
     fm.append("faq:")
     for q in article["faq"]:

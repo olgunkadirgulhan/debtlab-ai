@@ -27,6 +27,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BLOG_REVIEW_FIRST: ${{ vars.BLOG_REVIEW_FIRST }}
         run: python blog/generate.py
+      - name: Rewrite 2 older posts with the current prompt (REV)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python blog/generate.py --rewrite || true
+          python blog/generate.py --rewrite || true
       - name: Commit (Cloudflare Pages deploys on push)
         env:
           GH_TOKEN: ${{ github.token }}
