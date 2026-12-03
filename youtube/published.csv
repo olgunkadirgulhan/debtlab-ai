@@ -148,3 +148,4 @@ rc:cheapvs:21,2026-11-29 21:24,K5datXC0bo8,public,real_cost_cheapvs,"Cheap vs Ex
 rc:cheapvs:18,2026-11-30 23:25,lvXChQP8E5U,public,real_cost_cheapvs,"Cheap vs Expensive Laptop: $400 vs $1,200, Cost per Year",realcost
 rc:loan:20000,2026-12-01 19:31,4vQAhijMMSs,public,real_cost_loan,"$20,000: Personal Loan or Credit Card?",realcost
 rc:cheapvs:3,2026-12-02 20:25,pp_iFnzc7ck,public,real_cost_cheapvs,"Cheap vs Expensive Winter Coat: $60 vs $300, Cost per Year",realcost
+rc:savings:20000:10,2026-12-03 19:26,8HZtKth9G4c,public,real_cost_savings,"$20,000 in Savings: What It Is Really Worth in 10 Years",realcost
