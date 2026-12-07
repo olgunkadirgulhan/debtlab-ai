@@ -152,3 +152,4 @@ rc:savings:20000:10,2026-12-03 19:26,8HZtKth9G4c,public,real_cost_savings,"$20,0
 rc:cheapvs:11,2026-12-04 19:24,HJMBWXCoQ3c,public,real_cost_cheapvs,"Cheap vs Expensive Umbrella: $8 vs $50, Cost per Year",realcost
 rc:cheapvs:19,2026-12-05 22:24,DVwLAuMig7E,public,real_cost_cheapvs,"Cheap vs Expensive Smartphone: $200 vs $900, Cost per Year",realcost
 rc:cheapvs:32,2026-12-06 19:24,IacY5npyQWs,public,real_cost_cheapvs,"Cheap vs Expensive Car Battery: $100 vs $250, Cost per Year",realcost
+rc:cheapvs:25,2026-12-07 21:24,pG6kOWG5SX4,public,real_cost_cheapvs,"Cheap vs Expensive Air Fryer: $50 vs $250, Cost per Year",realcost
