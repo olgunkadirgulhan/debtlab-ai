@@ -1,32 +1,30 @@
 ---
-title: "Debt Snowball Example With 3 Debts | DebtLab"
-description: "See a debt snowball example with 3 debts. Learn how a $890 monthly budget pays off $17,500 in debt, compares to avalanche, and impacts credit."
+title: "Debt Snowball Example with 3 Debts"
+description: "Explore a debt snowball example with 3 debts totaling $17,500. See payoff timelines, total interest paid, and compare snowball with avalanche."
 date: 2026-10-23
+rev: 2
 keyword: "debt snowball example with 3 debts"
 calculator: /calculators/debt-avalanche/
 video: LgYhdJH44n4
+updated: 2026-12-08
 faq:
-  - q: "Which debt gets paid off first in a debt snowball example with 3 debts?"
-    a: "In a debt snowball strategy, the account with the lowest balance is paid off first regardless of interest rates. In our scenario with three balances, snowball first paid off the store card balance of $1,200 at 18.99%. Once the store card is cleared, payments roll into the larger Visa and car loan balances."
-  - q: "How long does it take to clear $17,500 in debt with a $890 monthly budget?"
-    a: "With a total debt of $17,500 and a monthly budget of $890, the total snowball time required to pay off all three balances is 1 year and 11 months. The avalanche method takes the exact same snowball time of 1 year and 11 months to achieve full payoff. Both methods successfully eliminate the debt within this timeline."
-  - q: "How much interest do you pay with the debt snowball compared to avalanche?"
-    a: "Under the debt snowball method, total snowball interest equals $2,579 across all three balances. Under the debt avalanche method, total interest drops to $2,454 because the high-rate Visa at 27.49% is targeted first. This produces an interest difference of $125, making avalanche the cheaper method."
-  - q: "How does paying off $17,500 in debt affect my credit score?"
-    a: "Paying down balances positively impacts amounts owed, which makes up 30% of FICO score weights, by lowering credit utilization under 30%, and under 10% is often better. On-time payments support payment history at 35% of score weight, where avoiding late payments is vital since late payments can stay on credit reports up to 7 years. Score range tiers span from 300 to 850 across Poor 300-579 up to Exceptional 800-850."
+  - q: "Which account gets paid off first in this 3-debt snowball example?"
+    a: "In this example, the debt snowball method targets the Store card of $1,200 at 18.99% first because it has the smallest balance. Once the Store card reaches zero, extra funds roll over to the Visa of $6,800 at 27.49%, followed by the Car loan of $9,500 at 7.9%."
+  - q: "How long does it take to clear $17,500 in total debt using this plan?"
+    a: "With a fixed monthly budget of $890, the total snowball time to clear all three debts is 1 year and 11 months. The debt avalanche method takes the exact same time of 1 year and 11 months for this scenario."
+  - q: "How much interest do you pay with the debt snowball versus the avalanche?"
+    a: "Total snowball interest for these accounts is $2,579, while avalanche interest equals $2,454. This creates an interest difference of $125, making avalanche the cheaper method for this specific debt profile."
+  - q: "How does paying off these 3 debts affect your credit score?"
+    a: "Making regular on-time payments supports your payment history, which makes up 35% of a FICO credit score ranging from 300 to 850. Paying down your balances also lowers your credit utilization toward the recommended guideline of under 30%, and under 10% is often better."
 ---
 
-Managing multiple balance obligations could feel challenging, but structured repayment strategies provide a clear, organized path forward. In this guide, we examine a debt snowball example with 3 debts to illustrate how focusing on smaller balances could help you build early momentum. Using exact numbers from our scenario calculations, we explain how prioritizing smaller obligations may simplify your monthly budget while steadily reducing total debt over time.
+Paying off multiple balances can feel overwhelming when you try to manage them all at once. The debt snowball method gives you a clear order to follow by targeting your smallest balance first while making required payments on the rest. In this guide, we walk through a debt snowball example with 3 debts to show how this approach works in practice. You can see how a fixed monthly budget pays down total debt over time, how much interest you could pay, and how it compares to alternative strategies.
 
-## Scenario Overview: Three Debts and One Monthly Budget
+## Scenario Overview: A 3-Debt Example
 
-To understand how the debt snowball methodology operates in practice, consider a personal financial profile involving three separate balance accounts that add up to a total debt of $17,500. A dedicated monthly budget of $890 is allocated to clear these balances.
+To see how the debt snowball works in real life, let us examine a detailed scenario with a total debt of $17,500. In this example, you hold three individual accounts with different balances and interest rates: a Store card of $1,200 at 18.99%, a Visa of $6,800 at 27.49%, and a Car loan of $9,500 at 7.9%.
 
-Here is the exact breakdown of the three balances included in this scenario:
-
-- Store card: $1,200 at 18.99%
-- Visa: $6,800 at 27.49%
-- Car loan: $9,500 at 7.9%
+To eliminate these debts, you establish a committed monthly budget of $890. This fixed monthly budget covers all required monthly payments while allowing you to send extra funds toward one focused debt at a time.
 
 | Item | Value |
 |---|---|
@@ -42,93 +40,96 @@ Here is the exact breakdown of the three balances included in this scenario:
 | Interest difference | $125 |
 | Cheaper method | avalanche |
 
-With a total debt of $17,500 and a committed monthly budget of $890, the debt snowball strategy organizes the repayment process by focusing entirely on balance size rather than interest rates.
+In the debt snowball method, you list your debts strictly by balance size from smallest to largest. For this scenario, the debt order is:
+- Store card: $1,200 balance at 18.99% interest
+- Visa: $6,800 balance at 27.49% interest
+- Car loan: $9,500 balance at 7.9% interest
 
-## How the Debt Snowball Strategy Works
+Notice that interest rates do not determine the order in the debt snowball framework. Even though the Visa carries a higher rate of 27.49%, the Store card comes first because its balance of $1,200 is the lowest among the three debts.
 
-The debt snowball strategy prioritizes balance payoff order from the smallest balance to the largest balance. Regardless of interest rates, extra payment effort is directed toward the account with the lowest dollar amount owed.
+## How the Debt Snowball Method Works Step by Step
 
-In our scenario, the balance amounts are structured as follows:
+The primary goal of the debt snowball strategy is to generate quick financial wins that help you maintain motivation. By eliminating an entire balance early in your plan, you reduce the number of open bills you handle each month. Here is how the math unfolds step by step over your payoff period.
 
-- The store card carries a balance of $1,200 at 18.99%.
-- The Visa carries a balance of $6,800 at 27.49%.
-- The car loan carries a balance of $9,500 at 7.9%.
+### Step One: Arrange Debts by Balance
+First, you list your three debts by balance without looking at interest rates. The Store card of $1,200 sits at the top of your list, followed by the Visa of $6,800, and finally the Car loan of $9,500. The total debt across these accounts equals $17,500.
 
-Under the debt snowball method, the store card is targeted first because its balance of $1,200 is smaller than the $6,800 Visa balance and the $9,500 car loan balance. Required minimum payments are maintained on the Visa and car loan to keep those accounts current, while all remaining funds from the monthly budget of $890 are applied toward the store card.
+### Step Two: Allocate Monthly Budget
+Each month, you dedicate your $890 monthly budget across all accounts. You pay the minimum required amount on the Visa of $6,800 at 27.49% and the Car loan of $9,500 at 7.9%. Every remaining dollar of your $890 monthly budget goes directly to the Store card of $1,200 at 18.99%.
 
-Once the store card balance of $1,200 at 18.99% is fully paid off, the store card is eliminated. The entire payment amount previously used for the store card rolls into the repayment amount for the next smallest balance, which is the Visa at $6,800 at 27.49%. Finally, after the Visa balance is eliminated, the full monthly budget of $890 is concentrated on the remaining car loan balance of $9,500 at 7.9%.
+### Step Three: Clear the Smallest Account
+Because you channel all extra money to the smallest balance, the debt snowball method clears the store card first. Knocking out the $1,200 balance completely eliminates one of your monthly obligations early in your schedule.
 
-This sequential rolling of payments creates a psychological snowball effect. Paying off the first balance quickly could boost motivation and provide tangible proof of progress early in the payoff journey.
+### Step Four: Roll Monthly Payments Over
+Once the Store card is paid off, you take the amount you were paying toward it and add it to the payment for the Visa. Your total monthly budget stays at $890, but now the Visa of $6,800 at 27.49% gets your main focus plus all leftover funds.
 
-## Detailed Walkthrough of the Debt Snowball Timeline
+### Step Five: Pay Off Remaining Accounts
+When the Visa balance drops to zero, you redirect your entire $890 monthly budget toward the Car loan of $9,500 at 7.9%. You continue making this $890 monthly payment until the final balance is completely cleared.
 
-Let us trace how the repayment process unfolds across the total debt of $17,500 using the monthly budget of $890.
+Under this plan, your total snowball time to pay off all three debts is 1 year and 11 months. Over the course of those months, your total snowball interest equals $2,579.
 
-First, the strategy focuses on the store card balance of $1,200 at 18.99%. Because this account has the lowest balance, the snowball first paid off option is the store card. Eliminating this balance early removes one monthly obligation from your financial list.
+## Comparing Snowball vs. Avalanche for These 3 Debts
 
-Second, with the store card paid off, the freed-up funds join the regular payments for the Visa balance of $6,800 at 27.49%. Although the Visa carries a higher interest rate than the store card, the debt snowball places it second because its balance of $6,800 is larger than the store card balance of $1,200 but smaller than the car loan balance of $9,500.
+When deciding how to tackle debt, it helps to compare the debt snowball with the debt avalanche method. While the snowball orders debts by balance size, the avalanche orders them strictly by interest rate.
 
-Third, once the Visa balance of $6,800 at 27.49% is cleared, the combined payment capacity focuses on the car loan balance of $9,500 at 7.9%.
+If you apply the debt avalanche strategy to these same three accounts, your order shifts based on interest rates:
+- Visa: $6,800 balance at 27.49% interest
+- Store card: $1,200 balance at 18.99% interest
+- Car loan: $9,500 balance at 7.9% interest
 
-Under this framework:
-- Total snowball time required to reach complete payoff is 1 year and 11 months.
-- Total snowball interest paid across all accounts equals $2,579.
+Under the avalanche strategy, the avalanche method clears the Visa first because it carries the highest interest rate at 27.49%.
 
-By maintaining the monthly budget of $890 consistently, the entire total debt of $17,500 is eliminated in 1 year and 11 months.
+Here is how the outcomes compare when using a monthly budget of $890 against the $17,500 total debt:
+- Snowball time: 1 year and 11 months
+- Avalanche time: 1 year and 11 months
+- Snowball interest: $2,579
+- Avalanche interest: $2,454
+- Interest difference: $125
+- Cheaper method: avalanche
 
-## Comparing Snowball and Avalanche Methods
+In this example, both methods achieve total freedom from debt in the exact same timeframe of 1 year and 11 months. However, the interest costs differ. The avalanche plan generates $2,454 in total interest, while the snowball plan generates $2,579 in total interest. The interest difference between them is $125, which makes avalanche the cheaper method overall.
 
-When evaluating debt payoff plans, comparing the debt snowball with the debt avalanche method provides helpful perspective. While the snowball method orders debts by balance size (smallest to largest), the avalanche method orders debts by interest rate (highest to lowest).
-
-Here is how the outcomes compare for our total debt of $17,500 with a monthly budget of $890:
-
-Under the debt snowball method:
-- First paid off: the store card
-- Total payoff timeline: 1 year and 11 months
-- Total interest cost: $2,579
-
-Under the debt avalanche method:
-- First paid off: the Visa
-- Total payoff timeline: 1 year and 11 months
-- Total interest cost: $2,454
-
-Because the debt avalanche method targets the Visa balance of $6,800 first due to its high interest rate of 27.49%, it reduces interest accumulation faster. In this comparison:
-- The cheaper method is the avalanche strategy.
-- The interest difference between the two approaches is $125.
-
-Notice that both methods achieve complete repayment within the exact same overall timeframe of 1 year and 11 months. However, choosing avalanche saves $125 in interest because the Visa carries a higher rate than the store card at 18.99% and the car loan at 7.9%.
-
-If your primary goal is minimizing total interest charges, using an avalanche approach could be advantageous. To run your own scenarios and evaluate interest savings across different repayment schedules, try our free [Debt Avalanche Calculator](/calculators/debt-avalanche/).
+Choosing between these methods comes down to personal preference. The avalanche saves an interest difference of $125 by targeting the high 27.49% rate on the Visa right away. On the other hand, the snowball clears the Store card of $1,200 first, offering a fast psychological win that may help you stick to your budget over all 12 months of the year.
 
 ## Credit Score Impact and Key Considerations
 
-Executing a repayment plan using a monthly budget of $890 directly influences several factors that shape your credit profile. Understanding Fico weights helps clarify how debt payoff intersects with credit scoring:
+Executing a structured payoff plan over 1 year and 11 months will impact your broader financial profile. Understanding how credit scoring models evaluate your debt can help you make informed decisions during your payoff plan.
 
-- Payment history: 35% of your score weight.
-- Amounts owed: 30% of your score weight.
-- Length of history: 15% of your score weight.
-- New credit: 10% of your score weight.
-- Credit mix: 10% of your score weight.
-
-Standard FICO scoring scales range from a score range of 300 to 850. Score tiers are defined as follows:
+Credit scores generated by FICO range from a minimum of 300 to a maximum of 850. Lenders group these numbers into standardized score tiers:
 - Poor: 300-579
 - Fair: 580-669
 - Good: 670-739
 - Very good: 740-799
 - Exceptional: 800-850
 
-Consistently dedicating $890 per month to maintain prompt payments reinforces payment history (35%), which is the single largest component of credit scores. Maintaining a clean payment history is essential because late payments can stay on credit reports up to 7 years.
+FICO calculates your credit score using five distinct weighting factors:
+- Payment history: 35%
+- Amounts owed: 30%
+- Length of history: 15%
+- New credit: 10%
+- Credit mix: 10%
 
-Furthermore, reducing your total debt of $17,500 improves amounts owed (30%), commonly measured via credit utilization. General guidelines suggest keeping balance utilization under 30%, and under 10% is often better for credit health. Payoff strategies that rapidly lower revolving credit lines, such as paying off the store card at $1,200 or the Visa at $6,800, could help lower your overall utilization ratio faster.
+Payment history carries the single highest weight at 35%. Making consistent, on-time payments each month toward your Store card, Visa, and Car loan protects this component. Keep in mind that late payments can stay on credit reports up to 7 years, so staying consistent with your monthly budget of $890 is essential.
 
-If you consider applying for new credit accounts or refinancing during your repayment journey, note that hard inquiries can stay on reports for 2 years and usually matter most in the first 12 months. Since there are 12 months per year, staying committed to your monthly budget of $890 over the full timeline of 1 year and 11 months allows your credit profile to strengthen as debts decrease and credit account age grows.
+Amounts owed account for 30% of your score, which heavily reflects your revolving credit utilization. A standard credit utilization guideline is to maintain balances under 30% of your available limits, though keeping utilization under 10% is often better for your score. Paying down the Store card ($1,200 at 18.99%) and the Visa ($6,800 at 27.49%) lowers your overall credit utilization quickly, which could assist in moving your score into higher score tiers over time.
 
-## Choosing the Right Approach for Your Financial Goals
+If you evaluate credit options while paying down your balances, remember that hard inquiries can stay on reports for 2 years and usually matter most in the first 12 months. Avoiding unnecessary credit applications preserves your score as you execute your plan.
 
-Selecting between the debt snowball and debt avalanche methods ultimately depends on whether you value immediate psychological wins or maximum interest savings.
+## Action Steps to Start Your Debt Snowball Today
 
-The debt snowball method provides quick feedback. By eliminating the store card balance of $1,200 at 18.99% early, you reduce your total number of open balances from three to two in short order. This quick victory could build confidence and help you maintain momentum over the entire 1 year and 11 months payoff duration.
+Ready to create your own debt elimination plan? Follow these concrete steps to begin:
 
-On the other hand, the debt avalanche method focuses on mathematical efficiency. By eliminating the Visa balance of $6,800 at 27.49% first, the avalanche method lowers total interest paid to $2,454 compared to $2,579 under snowball. This creates an interest difference of $125 in savings, making avalanche the cheaper method.
+### List Your Debts by Balance
+Gather all your current statements. Arrange your balances from smallest to largest, just like in our example where the Store card of $1,200 at 18.99% comes before the Visa of $6,800 at 27.49% and the Car loan of $9,500 at 7.9%.
 
-Both methods successfully wipe out the total debt of $17,500 within 1 year and 11 months using the monthly budget of $890. Evaluating your personal discipline and financial priorities could help you select the strategy that best fits your needs.
+### Set Your Monthly Payment Budget
+Calculate how much total money you can dedicate to debt payoff each month across all 12 months of the year. In our scenario, dedicating a monthly budget of $890 leads to a complete payoff in 1 year and 11 months.
+
+### Focus Surplus Cash on the Smallest Debt
+Pay standard minimums on all higher balances while putting every leftover dollar toward your smallest balance.
+
+### Roll Payments to Next Balance
+As each balance hits zero, add its entire monthly allocation into the payment for the next smallest debt.
+
+### Compare Payoff Tools
+Use interactive tools to test different repayment strategies for your unique numbers. You can run your balance numbers through our [Debt Avalanche Calculator](/calculators/debt-avalanche/) to see whether avalanche or snowball fits your financial goals best.
