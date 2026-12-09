@@ -154,3 +154,4 @@ rc:cheapvs:19,2026-12-05 22:24,DVwLAuMig7E,public,real_cost_cheapvs,"Cheap vs Ex
 rc:cheapvs:32,2026-12-06 19:24,IacY5npyQWs,public,real_cost_cheapvs,"Cheap vs Expensive Car Battery: $100 vs $250, Cost per Year",realcost
 rc:cheapvs:25,2026-12-07 21:24,pG6kOWG5SX4,public,real_cost_cheapvs,"Cheap vs Expensive Air Fryer: $50 vs $250, Cost per Year",realcost
 rc:work:loan:15000,2026-12-08 19:25,k2S3HZDP9TI,public,real_cost_work,"How Many Hours You Work to Pay the Interest on a $15,000 Loan",realcost
+rc:cheapvs:5,2026-12-09 20:25,NpzJQoVYibo,public,real_cost_cheapvs,"Cheap vs Expensive Vacuum Cleaner: $80 vs $500, Cost per Year",realcost
