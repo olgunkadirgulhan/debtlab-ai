@@ -67,6 +67,7 @@ export function SiteFooter() {
             <li><Link href="/embed/" className="hover:text-brand">Calculator widget</Link></li>
             <li><Link href="/blog/" className="hover:text-brand">Blog</Link></li>
             <li><Link href="/about/" className="hover:text-brand">About</Link></li>
+            <li><Link href="/methodology/" className="hover:text-brand">How we calculate</Link></li>
             <li><Link href="/contact/" className="hover:text-brand">Contact</Link></li>
             {LINKS.youtube_channel && (
               <li><a href={LINKS.youtube_channel} className="hover:text-brand" rel="noopener">YouTube</a></li>
