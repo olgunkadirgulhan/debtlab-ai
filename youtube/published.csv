@@ -157,3 +157,4 @@ rc:work:loan:15000,2026-12-08 19:25,k2S3HZDP9TI,public,real_cost_work,"How Many 
 rc:cheapvs:5,2026-12-09 20:25,NpzJQoVYibo,public,real_cost_cheapvs,"Cheap vs Expensive Vacuum Cleaner: $80 vs $500, Cost per Year",realcost
 rc:cheapvs:13,2026-12-10 23:26,IO49hLHxqBE,public,real_cost_cheapvs,"Cheap vs Expensive Car Tire: $100 vs $200, Cost per 1,000 miles",realcost
 rc:cheapvs:33,2026-12-11 20:26,FsBFArmW608,public,real_cost_cheapvs,"Cheap vs Expensive Desk Lamp: $15 vs $80, Cost per Year",realcost
+rc:cheapvs:7,2026-12-12 21:25,Bo5WLiQclAU,public,real_cost_cheapvs,"Cheap vs Expensive Office Chair: $100 vs $800, Cost per Year",realcost
