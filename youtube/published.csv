@@ -160,3 +160,4 @@ rc:cheapvs:33,2026-12-11 20:26,FsBFArmW608,public,real_cost_cheapvs,"Cheap vs Ex
 rc:cheapvs:7,2026-12-12 21:25,Bo5WLiQclAU,public,real_cost_cheapvs,"Cheap vs Expensive Office Chair: $100 vs $800, Cost per Year",realcost
 rc:cheapvs:14,2026-12-13 22:26,ktfBf0wzeew,public,real_cost_cheapvs,"Cheap vs Expensive Coffee Maker: $25 vs $150, Cost per Year",realcost
 rc:work:loan:3000,2026-12-14 19:26,xsiNrM18zmY,public,real_cost_work,"How Many Hours You Work to Pay the Interest on a $3,000 Loan",realcost
+rc:loan:25000,2026-12-15 21:26,AoZaWedEf14,public,real_cost_loan,"$25,000: Personal Loan or Credit Card?",realcost
