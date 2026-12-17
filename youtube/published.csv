@@ -162,3 +162,4 @@ rc:cheapvs:14,2026-12-13 22:26,ktfBf0wzeew,public,real_cost_cheapvs,"Cheap vs Ex
 rc:work:loan:3000,2026-12-14 19:26,xsiNrM18zmY,public,real_cost_work,"How Many Hours You Work to Pay the Interest on a $3,000 Loan",realcost
 rc:loan:25000,2026-12-15 21:26,AoZaWedEf14,public,real_cost_loan,"$25,000: Personal Loan or Credit Card?",realcost
 rc:cheapvs:15,2026-12-16 19:25,Xkf6us_ZGys,public,real_cost_cheapvs,"Cheap vs Expensive Bed Sheets: $30 vs $150, Cost per Year",realcost
+rc:cheapvs:28,2026-12-17 23:25,YLrXsXQK2sI,public,real_cost_cheapvs,"Cheap vs Expensive Pillow: $15 vs $80, Cost per Year",realcost
