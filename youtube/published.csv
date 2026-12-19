@@ -164,3 +164,4 @@ rc:loan:25000,2026-12-15 21:26,AoZaWedEf14,public,real_cost_loan,"$25,000: Perso
 rc:cheapvs:15,2026-12-16 19:25,Xkf6us_ZGys,public,real_cost_cheapvs,"Cheap vs Expensive Bed Sheets: $30 vs $150, Cost per Year",realcost
 rc:cheapvs:28,2026-12-17 23:25,YLrXsXQK2sI,public,real_cost_cheapvs,"Cheap vs Expensive Pillow: $15 vs $80, Cost per Year",realcost
 rc:cheapvs:22,2026-12-18 20:41,cOHuJvwqm94,public,real_cost_cheapvs,"Cheap vs Expensive Leather Belt: $10 vs $60, Cost per Year",realcost
+rc:card:6500:2,2026-12-19 21:26,saHO7BuX66Y,public,real_cost_card,"$6,500 on a Credit Card, Minimum Payments Only: The Real Cost",realcost
