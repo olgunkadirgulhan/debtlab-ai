@@ -24,7 +24,7 @@ permissions:
   actions: write   # to start deploy-site after a new commit
 
 concurrency:
-  group: repo-writes
+  group: shorts-3d   # own group: a 3D video takes about an hour and would block the other jobs
   cancel-in-progress: false
 
 jobs:

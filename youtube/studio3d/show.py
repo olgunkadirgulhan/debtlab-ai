@@ -20,7 +20,8 @@ def card(R, frame, v, i, base):
     if 'scenes' in v:
         T = v['scenes'][i]['t']; box = dict(tag=(0, 330, 1080, 960), meter=(0, 600, 1080, 1060), split=(0, 340, 1080, 960), tf=(0, 340, 1080, 1100)).get(T) or (0, 1000 - len(v['scenes'][i].get('rows') or v['scenes'][i].get('o') or [1, 2]) * 105 - 40, 1080, 1000 + len(v['scenes'][i].get('rows') or v['scenes'][i].get('o') or [1, 2]) * 105 - 10)
     else: box = (0, 190, 1080, 720) if i == 0 else (0, 190, 1080, 840) if i == 1 else (0, 840, 1080, 1370 if i == 2 else 1590)
-    im = f.crop(box); k = min(1.0, 780 / (im.height * 980 / 1080)); return rounded(im.resize((int(980 * k), int(im.height * 980 / 1080 * k)), Image.LANCZOS))
+    im = f.crop(box); k = min(1.0, 780 / (im.height * 980 / 1080)); im = rounded(im.resize((int(980 * k), int(im.height * 980 / 1080 * k)), Image.LANCZOS))
+    c = Image.new('RGBA', (980, im.height)); c.alpha_composite(im, ((980 - im.width) // 2, 0)); return c      # full width: the engine scales pictures by width
 
 
 def render(R, RM, v, mp4, n=0):
