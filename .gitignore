@@ -9,3 +9,4 @@ youtube/secrets.local.env
 # paid product files (public repo): build locally with tools/planner/
 product/
 tools/pinterest/out/
+node_modules/

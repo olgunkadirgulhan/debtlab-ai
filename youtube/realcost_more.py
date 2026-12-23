@@ -77,6 +77,7 @@ def key_for(k, rnd, D):
 
 
 def build(key, D, rnd):
+    money = R.money   # 'cheapvs' replaces it below; without this line every other format crashed
     k = key[0]; B = []; facts = []; src = 'Rates: Federal Reserve G.19 / Freddie Mac via FRED'
     card, car, loan, m30, m15 = (D[x]['value'] for x in ('card', 'car', 'loan', 'm30', 'm15'))
     wage, sav, inf = D['wage']['value'], D['sav']['value'], D['cpi_yoy']['value']

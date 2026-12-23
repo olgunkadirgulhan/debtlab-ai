@@ -572,7 +572,9 @@ def main():
             raise SystemExit('25 denemede yeni başlık bulunamadı')
         log(f'[realcost] {tid} → {v["title"]}')
         import realcost_more as RM
-        mp4 = (RM.render if 'scenes' in v else render)(v, OUT / f'{datetime.now(timezone.utc):%Y-%m-%d}_{i}.mp4')
+        from studio3d import show
+        out = OUT / f'{datetime.now(timezone.utc):%Y-%m-%d}_{i}.mp4'
+        mp4 = show.render(sys.modules[__name__], RM, v, out, len(seen)) or (RM.render if 'scenes' in v else render)(v, out)
         if DRY:
             log(f'  [dry-run] {mp4}\n{v["desc"]}'); continue
         vid = upload.upload(mp4, v['title'] + ' #Shorts', v['desc'], v['tags'], privacy)
