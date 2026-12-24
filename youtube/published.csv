@@ -168,3 +168,4 @@ rc:card:6500:2,2026-12-19 21:26,saHO7BuX66Y,public,real_cost_card,"$6,500 on a C
 rc:spend:groceries,2026-12-20 19:26,BPxmis_N2SE,public,real_cost_spend,"The Real Cost of Groceries: $6,491 a Year 🛒",realcost
 rc:cheapvs:24,2026-12-21 20:26,y4vQM9TUDdg,public,real_cost_cheapvs,"Cheap vs Expensive Toaster: $20 vs $150, Cost per Year",realcost
 rc:downpay:450000,2026-12-23 22:27,_1Rj2AAXuYI,public,real_cost_downpay,"$450,000 House: 5% vs 10% vs 20% Down, Real Cost",realcost
+rc:extramortgage:400000,2026-12-24 22:37,YAGGk3j4ROc,public,real_cost_extramortgage,"$100 Extra a Month on a $400,000 Mortgage: Years Saved",realcost
