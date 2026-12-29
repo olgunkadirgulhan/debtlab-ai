@@ -172,3 +172,4 @@ rc:extramortgage:400000,2026-12-24 22:37,YAGGk3j4ROc,public,real_cost_extramortg
 rc:ratebump:550000,2026-12-25 22:56,mmsiGfXT_0I,public,real_cost_ratebump,"What 1% More on a Mortgage Costs on a $550,000 House",realcost
 rc:carbudget:350,2026-12-26 23:04,L7-ILzAECAo,public,real_cost_carbudget,How Much Car Does $350 a Month Buy?,realcost
 rc:aprladder:5000,2026-12-28 00:00,EQRVPQWUbPk,public,real_cost_aprladder,"$5,000 for 3 Years at 0% to 22% APR",realcost
+rc:higherlower:20000:6500,2026-12-29 22:26,M5PCs87Vzh8,public,real_cost_higherlower,"More Interest: $20,000 Car Loan or $6,500 on a Card?",realcost
